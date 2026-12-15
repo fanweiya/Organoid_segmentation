@@ -1,0 +1,26 @@
+Organoid segmentation for Android
+
+The application adapts the Paddle Lite Android segmentation demo for
+organoid images. Original application contributions use Apache-2.0.
+
+Paddle Lite demo and runtime
+  Copyright (c) 2016 PaddlePaddle Authors. All Rights Reserved.
+  https://github.com/PaddlePaddle/Paddle-Lite-Demo
+  https://github.com/PaddlePaddle/Paddle-Lite/tree/v2.9.1
+  Apache License 2.0. See LICENSES/Paddle-Lite.txt.
+
+OpenCV 4.5.0
+  OpenCV contributors, https://github.com/opencv/opencv/tree/4.5.0
+  Apache License 2.0. See LICENSE.
+
+AppCompatPreferenceActivity.java
+  Copyright (C) 2014 The Android Open Source Project
+  Apache License 2.0. See the source header and LICENSE.
+
+PinchImageView.java
+  Adapted from https://github.com/boycy815/PinchImageView
+  Author credited in the file as clifford. See LICENSES/PinchImageView.txt
+  for the original MIT notice.
+
+The application license does not relicense models, image assets, native
+libraries, packaged dependencies or build tools supplied by others.
